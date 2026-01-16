@@ -26,9 +26,6 @@ The dataset contains patient demographics, disease categories, treatment types, 
 - Highlighted disease trends by region
 - Revealed cost drivers impacting healthcare spend
 
-## Dashboard Preview
-![Dashboard](screenshots/dashboard_overview.png)
-
 ## Author
 Grace Therese Bijo
 
